@@ -1,6 +1,6 @@
 # 💫 Hi 👋, I'm Pawan Kr. PandiT
-**Aspiring **Cybersecurity Engineer** from Raipur, India.  
-I am focused on building practical skills in **network security, ethical hacking, and secure coding**
+Aspiring **Cybersecurity Engineer** from Raipur, India.  
+I am focused on building practical skills in **network security, ethical hacking, and secure coding**.
 
 Email Me 👉 ✉️ **pawankumar784676@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
