@@ -1,16 +1,14 @@
 # 💫 Hi 👋, I'm Pawan Kr. PandiT
-**A passionate Cyber security || Cyber Engineer || From Raipur C.G India**
+**Aspiring **Cybersecurity Engineer** from Raipur, India.  
+I am focused on building practical skills in **network security, ethical hacking, and secure coding**
 
 Email Me 👉 ✉️ **pawankumar784676@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently study on:** Kalinga University
-- 🌱 **I’m currently learning:** Cyber security
-- 👯 **I’m looking to collaborate on:** 
-- 🤔 **I’m looking for help with:** 
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Pawan Sir
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+## About Me
+- 🎓 Currently studying at **Kalinga University**
+- 🌱 Learning: **Cybersecurity, Python, Linux, Networking**
+- 🔐 Interested in: **SOC Operations, Vulnerability Assessment, Web Security**
+- 🤝 Open to: **Internships, collaboration, and beginner-friendly security projects**
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pawan0021786) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pawan-kumar-pandit-651954302) ![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawankumar784676@gmail.com) 
